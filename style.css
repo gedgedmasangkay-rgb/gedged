@@ -1,0 +1,67 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fe8ff8;
+    padding-top: 300px;
+    text-align: center;
+}
+
+.main-box {
+    background: rgb(252, 191, 247);
+    width: 500px;
+    margin: auto;
+    padding: 100px;
+    border-radius: 1px;
+
+    border: 1px solid;
+    border-image: linear-gradient(45deg, #ff00ff, #00c8ff) 1;
+
+    box-shadow: 0px 0px 20px rgba(255, 0, 255, 0.3),
+                0px 0px 20px rgba(0, 200, 255, 0.3);
+}
+
+#nameBox {
+    padding: 20px;
+    width: 60%;
+    font-size: 18px;
+    background-color: rgb(251, 251, 251);
+    border-radius: 10px;
+
+    box-shadow: 0px 0px 20px rgb(43, 154, 239),
+                0px 0px 20px rgba(255, 33, 229, 0.989);
+    
+}
+
+#submitBtn {
+    padding: 10px 5px;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 5px;
+    margin-top: 15px;
+    border-radius: 10px;
+
+    box-shadow: 0px 0px 20px rgb(68, 174, 255),
+                0px 0px 20px rgba(255, 33, 229, 0.989);
+    
+}
+
+#output {
+    display: none;
+    margin-top: 100px;
+}
+
+.floating {
+    width: 180px;
+    animation: float 1s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+#welcomeText {
+    margin-top: 15px;
+    font-size: 28px;
+    font-weight: bold;
+}
